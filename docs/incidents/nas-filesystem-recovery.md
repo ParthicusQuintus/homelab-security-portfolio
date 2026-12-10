@@ -189,8 +189,8 @@ Separate restoration from long-term corrective action. Returning service was the
 
 ## Related Portfolio Projects
 
-- Network Architecture
-- Proxmox VE and Centralized Infrastructure
+- [Network Architecture](docs/architecture/network-design.md)
+- [Proxmox VE and Centralized Infrastructure](docs/infrastructure/proxmox.md)
 
 ---
 
