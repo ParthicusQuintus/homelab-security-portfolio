@@ -41,4 +41,4 @@ Documentation is being added incrementally as I work through the environment.
 
 ## Incident Response & Disaster Recovery
 
-- [Critical NAS Recovery Case Study](../incidents/nas-filesystem-recovery.md)
+- [Critical NAS Recovery Case Study](docs/incidents/nas-filesystem-recovery.md)
