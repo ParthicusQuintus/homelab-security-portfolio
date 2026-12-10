@@ -38,3 +38,7 @@ Documentation is being added incrementally as I work through the environment.
 - Traefik reverse proxy and edge security
 - Security automation with n8n
 - Linux hardening and compliance
+
+## Incident Response & Disaster Recovery
+
+- [Critical NAS Recovery Case Study](../incidents/nas-filesystem-recovery.md)
